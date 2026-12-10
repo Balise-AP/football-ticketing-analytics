@@ -1,0 +1,6 @@
+stand,block,commercial_capacity,available,price_eur
+North,N01,500,40,20
+North,N02,500,60,25
+South,S01,600,300,30
+East,E01,800,240,45
+West,W01,700,140,60
